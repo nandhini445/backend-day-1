@@ -1,0 +1,23 @@
+{
+  "name": "backend-day-1",
+  "version": "1.0.0",
+  "description": "started backend project",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+"start":"node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nandhini445/backend-day-1.git"
+  },
+  "author": "nandhini",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nandhini445/backend-day-1/issues"
+  },
+  "homepage": "https://github.com/nandhini445/backend-day-1#readme",
+  "keywords": [
+    "logo"
+  ]
+}
